@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    plugins {
+        id 'io.quarkus.extension' version "${quarkusPluginVersion}" 
+    }
+}
+
+rootProject.name = 'my-ext'
+
+include 'runtime', 'deployment'

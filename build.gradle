@@ -1,0 +1,19 @@
+subprojects {
+    group = 'net.devk' 
+    version = '1.0-SNAPSHOT'
+
+    apply plugin: 'java'
+    apply plugin: 'maven-publish'
+
+
+    repositories {
+        mavenCentral()
+    }
+
+    test {
+        systemProperty "java.util.logging.manager", "org.jboss.logmanager.LogManager"
+        jvmArgs "--add-opens", "java.base/java.lang=ALL-UNNAMED", 
+                "--add-opens", "java.base/java.lang.invoke=ALL-UNNAMED"
+    }
+
+}
